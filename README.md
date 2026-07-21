@@ -1,4 +1,4 @@
-# daily-coading# My LeetCode Stats
+# daily-coading# My LeetCode in java language Stats
 
 ![LeetCode Stats](https://leetcard.jacoblin.cool/JAFFINLEETCODE)
 # My LeetCode Stats 
